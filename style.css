@@ -1,0 +1,74 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+  display: flex;
+  /* justify-content: center;  */
+  height: 100%;
+  margin: 0;
+
+}
+
+form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  width: 700px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  transition: transform 0.2s ease;
+}
+
+form:hover {
+  transform: scale(1.02);
+}
+
+h2 {
+  grid-column: span 2;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 24px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #444;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus, select:focus {
+  border-color: #74ebd5;
+  box-shadow: 0 0 6px rgba(116, 235, 213, 0.6);
+  outline: none;
+}
+
+.submit-btn {
+  grid-column: span 2;
+  text-align: center;
+}
+
+input[type="submit"] {
+  background: #74ebd5;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 12px 25px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background: #4bb3a7;
+}
